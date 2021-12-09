@@ -1,12 +1,12 @@
 # Installing
 
-### On Windows
+## On Windows
 Run the following code in your Windows terminal (Windows PowerShell) to install PyEncrypter.
 ```bash
 pip install PyEncrypter
 ```
 
-### On Mac
+## On Mac
 Run the following code in your Mac terminal to install PyEncrypter.
 ```bash
 pip3 install PyEncrypter
@@ -15,13 +15,13 @@ pip3 install PyEncrypter
 
 # Updating
 
-### On Windows
+## On Windows
 Run the following code in your Windows terminal (Windows PowerShell) to update PyEncrypter.
 ```bash
 pip install PyEncrypter --update
 ```
 
-### On Mac
+## On Mac
 Run the following code in your Mac terminal to update PyEncrypter.
 ```bash
 pip3 install PyEncrypter --update
